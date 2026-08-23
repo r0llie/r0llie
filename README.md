@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile! I'm r0llie, a passionate software engineer with a focus on setting up nodes for various testnets and mainnets. Here's a glimpse of what you'll find on my profile:
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/r0llie_?style=social)](https://twitter.com/0xAtaturk2)
+[![Twitter Follow](https://img.shields.io/twitter/follow/r0llie_?style=social)](https://twitter.com/rolliesol)
 [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCrH0Z3c6tOz5eoc89tFD2WA?style=social)](https://www.youtube.com/channel/UCrH0Z3c6tOz5eoc89tFD2WA)
 [![GitHub followers](https://img.shields.io/github/followers/r0llie?style=social)](https://github.com/r0llie)
 
@@ -33,7 +33,7 @@ I'm a software engineer who loves exploring new technologies and contributing to
 ## Connect with Me
 
 - GitHub: [r0llie](https://github.com/r0llie)
-- Twitter: [@0xAtaturk2](https://twitter.com/0xAtaturk2)
+- Twitter: [@rolliesol](https://twitter.com/rolliesol)
 - Medium: [r0llie](https://medium.com/@r0llie)
 
 ## Stats
