@@ -19,7 +19,7 @@ I build on-chain products and explore where privacy, payments and automation mee
 
 | 🔐 [Sento](https://github.com/r0llie/Sento) | ⚡ [Errand](https://github.com/r0llie/errand-arc) |
 | :--- | :--- |
-| Private invoices and confidential payments on Solana using Light Protocol's ZK Compression. | Agentic commerce on Arc: finding merchants and settling with USDC. |
+| Private invoices and confidential payments on Solana using Light Protocol's ZK Compression. [Live demo](https://sento-six.vercel.app) | USDC-focused Arc commerce prototype: merchant discovery with simulated x402 and escrow settlement. |
 | `Solana` · `Light Protocol` | `Arc` · `x402` · `USDC` |
 
 🔎 Also built [windows-forensics](https://github.com/r0llie/windows-forensics), a Python toolbox for exploring Windows artifacts.
