@@ -1,43 +1,35 @@
-# Hello, I'm r0llie! 👋
+![r0llie — Solana, ZK and automation](https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:06b6d4&height=180&section=header&text=r0llie&fontSize=54&fontColor=ffffff&fontAlignY=37&desc=Solana%20%7C%20ZK%20%7C%20Automation&descAlignY=60&descSize=18)
 
-Welcome to my GitHub profile! I'm r0llie, a passionate software engineer with a focus on setting up nodes for various testnets and mainnets. Here's a glimpse of what you'll find on my profile:
+### building useful things on-chain
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/r0llie_?style=social)](https://twitter.com/rolliesol)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCrH0Z3c6tOz5eoc89tFD2WA?style=social)](https://www.youtube.com/channel/UCrH0Z3c6tOz5eoc89tFD2WA)
-[![GitHub followers](https://img.shields.io/github/followers/r0llie?style=social)](https://github.com/r0llie)
+![Solana](https://img.shields.io/badge/Solana-151326?style=for-the-badge&logo=solana&logoColor=9945FF) ![TypeScript](https://img.shields.io/badge/TypeScript-151326?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-151326?style=for-the-badge&logo=python&logoColor=FFD43B) ![ZK + Privacy](https://img.shields.io/badge/ZK%20%2B%20Privacy-8B5CF6?style=for-the-badge)
 
-## About Me
+**Web3 developer · Solana & EVM · automation**
 
-I'm a software engineer who loves exploring new technologies and contributing to open-source projects. I hold a degree in Computer Science and have a strong background in software development.
+I build on-chain products and explore where privacy, payments and automation meet practical user experiences.
 
-## Experience
+## What I'm exploring
 
-### Testnets
+- Solana and EVM applications
+- Zero-knowledge systems and privacy
+- Automation, trading tools and on-chain products
+- Node operations and testnet infrastructure
 
-- **Celestia**: Participated in Celestia testnet.
-- **Mina**: Contributed to the Mina testnet.
-- **Concordium**: Engaged in Concordium testnet activities.
-- **Subspace**: Actively involved in the Subspace testnet.
-- **Dymension**: Contributed to the Dymension testnet.
-- **Other Testnets**: Participated in numerous other testnets including Casper, Humanode, Humans, Hopr, Kira, Stargaze, NYM, Polkadex, OmniFlix, Quicksilver, Meson Network, Aleo, Forta, Obol, Stride, Sei, and more.
+## Selected work
 
-### Mainnets
+| 🔐 [Sento](https://github.com/r0llie/Sento) | ⚡ [Errand](https://github.com/r0llie/errand-arc) |
+| :--- | :--- |
+| Private invoices and confidential payments on Solana using Light Protocol's ZK Compression. | Agentic commerce on Arc: finding merchants and settling with USDC. |
+| `Solana` · `Light Protocol` | `Arc` · `x402` · `USDC` |
 
-- Currently running nodes on Mina, Forta, Humanode, and Obol Mainnet Beta.
+🔎 Also built [windows-forensics](https://github.com/r0llie/windows-forensics), a Python toolbox for exploring Windows artifacts.
 
-## Skills
+## Background
 
-- Proficient in Python, JavaScript, Java, and C++.
-- Experienced in video editing, community management, and visual design.
+I've run nodes across testnets including Celestia, Mina, Concordium, Subspace and Dymension, and have worked with Mina, Forta, Humanode and Obol mainnets.
 
-## Connect with Me
+I work with TypeScript, JavaScript and Python, with experience in Java, C++, community management, video editing and visual design.
 
-- GitHub: [r0llie](https://github.com/r0llie)
-- Twitter: [@rolliesol](https://twitter.com/rolliesol)
-- Medium: [r0llie](https://medium.com/@r0llie)
+## Find me
 
-## Stats
-
-![r0llie's GitHub Stats](https://github-readme-stats.vercel.app/api?username=r0llie&show_icons=true&theme=radical)
-
-Feel free to reach out if you have any questions or if you'd like to collaborate on a project!
+[X / Twitter](https://x.com/rolliesol) · [Website](https://rollie.cc) · [Medium](https://medium.com/@r0llie)
